@@ -37,7 +37,7 @@ uvicorn backend_main:app --reload
 streamlit run streamlit_app.py
 ```
 
-## PDF DIFF streamlite + FastAPI Result page image
+## Web application Result page image
 
 - output 1:
 
