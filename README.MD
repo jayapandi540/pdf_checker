@@ -41,12 +41,12 @@ streamlit run streamlit_app.py
 
 - output 1:
 
-![Demo](https://github.com/jayapandi540/pdf_checker/main/images/first_output_image.jpg)
+![screenshot:1](https://raw.githubusercontent.com/jayapandi540/pdf_checker/main/results_images/first_output_image.jpg)
 
 - output 2:
 
-![Demo](https://github.com/jayapandi540/pdf_checker/main/images/second_output_image.jpg)
+![screenshot:2](https://raw.githubusercontent.com/jayapandi540/pdf_checker/main/results_images/second_output_image.jpg)
 
 - output 3:
 
-![Demo](https://github.com/jayapandi540/pdf_checker/main/images/third_output_image.jpg)
+![screenshot:3](https://raw.githubusercontent.com/jayapandi540/pdf_checker/main/results_images/second_output_image.jpg)
